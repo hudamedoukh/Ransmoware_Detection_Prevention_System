@@ -1,0 +1,17 @@
+Process : NetCfgNotifyObjectHost.exe
+PID     : 31704
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 3.28 ms
+Time to Detection : 15.18 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

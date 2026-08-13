@@ -1,0 +1,17 @@
+Process : FullTrustNotifier.exe
+PID     : 8160
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 6.38 ms
+Time to Detection : 15.01 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

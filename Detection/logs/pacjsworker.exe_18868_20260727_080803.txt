@@ -1,0 +1,17 @@
+Process : pacjsworker.exe
+PID     : 18868
+Reason code : exited-before-attach
+Status : العملية سكرت قبل الـ attach
+Explanation : الـ PID اختفى قبل ما Frida تلحق تتعلق فيه (عملية قصيرة العمر).
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 7.37 ms
+Time to Detection : 15.22 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

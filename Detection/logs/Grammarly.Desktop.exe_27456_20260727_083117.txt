@@ -1,0 +1,12 @@
+Process : Grammarly.Desktop.exe
+PID     : 27456
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 323.27 ms
+Time to Detection : 15.10 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

@@ -1,0 +1,17 @@
+Process : upfc.exe
+PID     : 8652
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 9.58 ms
+Time to Detection : 55.32 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

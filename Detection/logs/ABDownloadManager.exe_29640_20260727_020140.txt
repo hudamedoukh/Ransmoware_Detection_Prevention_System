@@ -1,0 +1,15 @@
+Process : ABDownloadManager.exe
+PID     : 29640
+Reason  : attach-hung-after-15s
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 13.28 ms
+Time to Detection : 15.02 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

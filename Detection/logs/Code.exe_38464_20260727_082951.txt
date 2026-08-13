@@ -1,0 +1,12 @@
+Process : Code.exe
+PID     : 38464
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 4.95 ms
+Time to Detection : 16.63 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

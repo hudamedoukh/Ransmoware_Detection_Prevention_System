@@ -1,0 +1,17 @@
+Process : pacjsworker.exe
+PID     : 31436
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 31.97 ms
+Time to Detection : 15.11 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

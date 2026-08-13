@@ -1,0 +1,12 @@
+Process : msedgewebview2.exe
+PID     : 12948
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 17.05 ms
+Time to Detection : 60.99 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

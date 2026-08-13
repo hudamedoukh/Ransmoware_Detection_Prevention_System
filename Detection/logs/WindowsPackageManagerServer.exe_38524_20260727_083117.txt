@@ -1,0 +1,12 @@
+Process : WindowsPackageManagerServer.exe
+PID     : 38524
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 16.40 ms
+Time to Detection : 14.56 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

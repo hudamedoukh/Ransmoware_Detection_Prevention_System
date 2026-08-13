@@ -1,0 +1,17 @@
+Process : splwow64.exe
+PID     : 31500
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 7.63 ms
+Time to Detection : 30.20 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

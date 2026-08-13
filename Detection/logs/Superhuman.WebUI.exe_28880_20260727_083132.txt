@@ -1,0 +1,12 @@
+Process : Superhuman.WebUI.exe
+PID     : 28880
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 3.23 ms
+Time to Detection : 16.71 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

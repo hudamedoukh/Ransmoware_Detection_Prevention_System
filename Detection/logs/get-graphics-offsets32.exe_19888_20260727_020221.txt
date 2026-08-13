@@ -1,0 +1,15 @@
+Process : get-graphics-offsets32.exe
+PID     : 19888
+Reason  : exited-before-attach
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 9.42 ms
+Time to Detection : 3.25 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

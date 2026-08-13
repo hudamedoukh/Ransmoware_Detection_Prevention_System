@@ -1,0 +1,17 @@
+Process : Code.exe
+PID     : 16316
+Reason code : attach-hung-after-15s
+Status : الـ attach علّق
+Explanation : frida.attach / تحميل الـ hooks أخذ أكثر من 15 ثانية فانوقف.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 5.43 ms
+Time to Detection : 15.19 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

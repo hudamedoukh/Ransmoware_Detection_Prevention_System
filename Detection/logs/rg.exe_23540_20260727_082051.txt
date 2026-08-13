@@ -1,0 +1,17 @@
+Process : rg.exe
+PID     : 23540
+Reason code : exited-before-attach
+Status : Process exited before attach
+Explanation : The PID disappeared before Frida could attach (short-lived process).
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 14.75 ms
+Time to Detection : 0.08 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

@@ -1,0 +1,15 @@
+Process : obs-qsv-test.exe
+PID     : 26980
+Reason  : exited-before-attach
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 11.39 ms
+Time to Detection : 6.61 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

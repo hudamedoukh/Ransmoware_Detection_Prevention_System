@@ -1,0 +1,17 @@
+Process : msedgewebview2.exe
+PID     : 8388
+Reason code : attach-hung-after-15s
+Status : Attach hung
+Explanation : frida.attach / hook loading took longer than 15s and was aborted.
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 7.66 ms
+Time to Detection : 15.21 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

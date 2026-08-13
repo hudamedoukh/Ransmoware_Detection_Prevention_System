@@ -1,0 +1,17 @@
+Process : cscript.exe
+PID     : 34880
+Reason code : exited-before-attach
+Status : العملية سكرت قبل الـ attach
+Explanation : الـ PID اختفى قبل ما Frida تلحق تتعلق فيه (عملية قصيرة العمر).
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 7.67 ms
+Time to Detection : 53.65 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

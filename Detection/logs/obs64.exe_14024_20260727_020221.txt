@@ -1,0 +1,15 @@
+Process : obs64.exe
+PID     : 14024
+Reason  : attach-hung-after-15s
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 11.35 ms
+Time to Detection : 15.07 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

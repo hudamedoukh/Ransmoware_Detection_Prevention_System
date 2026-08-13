@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Support Vector Machine,0.969173859432799,0.9682539682539683,0.953125,0.9606299212598425

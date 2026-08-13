@@ -1,0 +1,15 @@
+Process : FMAPP.exe
+PID     : 14836
+Reason  : attach-hung-after-15s
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 6.02 ms
+Time to Detection : 17.62 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

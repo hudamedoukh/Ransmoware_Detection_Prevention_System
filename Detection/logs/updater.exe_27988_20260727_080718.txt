@@ -1,0 +1,17 @@
+Process : updater.exe
+PID     : 27988
+Reason code : exited-before-attach
+Status : العملية سكرت قبل الـ attach
+Explanation : الـ PID اختفى قبل ما Frida تلحق تتعلق فيه (عملية قصيرة العمر).
+Raw count : 0
+Unique consecutive : 0
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 4.83 ms
+Time to Detection : 79.53 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

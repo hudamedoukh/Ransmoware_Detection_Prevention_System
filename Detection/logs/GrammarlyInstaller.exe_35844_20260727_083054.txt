@@ -1,0 +1,12 @@
+Process : GrammarlyInstaller.exe
+PID     : 35844
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 5.67 ms
+Time to Detection : 25.01 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------

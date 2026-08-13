@@ -1,0 +1,12 @@
+Process : rg.exe
+PID     : 31416
+Prediction : Benign
+Confidence : 0.51%
+Inference Time : 7.90 ms
+Time to Detection : 19.66 s
+
+Unique APIs
+----------------------------------------
+
+Sequence (raw)
+----------------------------------------
